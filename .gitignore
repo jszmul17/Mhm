@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Xcode
+build/
+DerivedData/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+
+# Swift Package Manager
+.swiftpm/
+.build/
+Packages/
+Package.resolved
+
+# Node
+node_modules/
+dist/
+
+# Secrets
+.env
+*.p8
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
